@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Beranda - Website Profil Santri{% endblock %}
+{% block page_title %}HSI Boarding School Purworejo{% endblock %}
+{% block subtitle %}Website Profil Sederhana - Kelas X{% endblock %}
+
+{% block content %}
+  <section class="box">
+    <h3 class="section-title">Pengantar</h3>
+    <p class="lead">
+      Selamat datang di website profil sederhana saya. <br />
+      Situs ini berisi biodata, hobi, dan cita-cita saya sebagai siswa HSI
+      Boarding School Purworejo. <br />
+      Silakan jelajahi tautan navigasi di atas untuk mengenal saya lebih dekat.
+    </p>
+  </section>
+  <section class="card avatar-section">
+        <h2 class="judul"><span>🧑‍💻</span> Avatar Favorit</h2>
+        <div class="avatar-row">
+          <img src="{%static 'images/hacker.png' %}" alt="Avatar" class="avatar" />
+          <div class="avatar-text">
+            <p>
+              Berikut ini avatar dari internet yang menggambarkan minat saya:
+            </p>
+            <p>
+              Saya tertarik di dunia keamanan siber dan ingin menjadi
+              <b>ethical hacker</b> yang berkontribusi secara <b>halal</b> &
+              bermanfaat.<br />
+              Ke depan saya akan belajar lebih dalam dan mengambil sertifikasi
+              resmi untuk menambah kompetensi.
+            </p>
+          </div>
+        </div>
+  </section>
+  <footer>
+      <p>&copy; 2025 HSI Boarding School Purworejo. All rights reserved.</p>
+ </footer>
+{% endblock %}

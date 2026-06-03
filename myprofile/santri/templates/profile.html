@@ -1,0 +1,89 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Beranda{% endblock %}
+{% block page_title %}Biodata Saya{% endblock %}
+{% block subtitle %}Kelas C: Asrama inbu Qoyyim{% endblock %}
+
+{% block content %}
+  <section class="card biodata">
+    <h2 class="judul">📖 Biodata Singkat</h2>
+        <div class="bio-content">
+          <img src="{%static 'images/2jari.jpg' %}" alt="Foto Profil" class="profil" />
+          <div class="bio-text">
+            <p>
+              Assalamu’alaikum! Saya adalah siswa IT HSI Boarding School
+              Purworejo.<br />
+              Saya menyukai belajar teknologi dan ingin menjadi pribadi yang
+              selalu menebar manfaat.<br />
+              Saat ini saya sedang belajar materi HTML & CSS dasar untuk membuat
+              website sederhana.
+            </p>
+          </div>
+        </div>
+  </section>
+  <section class="card">
+    <h2 class="judul">🎯 Hobi</h2>
+        <ul>
+          <li>Ngoding</li>
+          <li>Membaca</li>
+          <li>Berenang dan Berendam</li>
+          <li>Menulis rasa</li>
+        </ul>
+  </section>
+  <section class="card">
+    <h2 class="judul">🚀 Cita-cita</h2>
+        <ol>
+          <li>Masuk Syurga🕊️🤍</li>
+          <li>Da'i Keche✒️🪶</li>
+          <li>Programmer🧑‍💻</li>
+          <li>Ethical Hacker💻</li>
+          <li>Sehidup Ssyurga bersamanya 😄</li>
+        </ol>
+  </section>
+  <section class="card">
+    <h2 class="judul">🪶 puisi</h2>
+        <p>Untukmu , yang sedang berjuang di bawah atap pondok itu🌸<br /></p>
+
+        <p>
+          kadang dunia terlalu riuh, <br />
+          dan suara yang datang bukan selalu lembut. <br />
+          tapi di sela teguran, <br />
+          ada Allah yang melihat kesungguhanmu, <br />
+          menyimpan lelahmu sebagai pahala, <br />
+          dan menenangkan hatimu dengan cara yang diam-diam indah. <br />
+
+          biarlah orang bicara,<br />
+          biarlah hari terasa panjang.<br />
+          yang penting kau tetap setia di jalan yang benar,<br />
+          tetap lembut, tetap sabar,<br />
+          karena langit mencatat semua air mata yang tak kau tunjukkan.<br />
+
+          dan kalau suatu malam kau merasa sendiri,<br />
+          ingatlah — ada seseorang yang selalu mendoakanmu,<br />
+          meski namanya hanya terucap dalam sujud yang sunyi.<br />
+        </p>
+        <p
+          style="
+            text-align: right;
+            font-style: italic;
+            color: #9ca3af;
+            margin-top: 10px;
+          "
+        >
+          — AL.1967.ZA, selalu jadi rahasia dua hati.🤍🕊️
+        </p>
+  </section>
+  <section class="card">
+        <h2 class="judul">📞 Kontak</h2>
+        <p>
+          <b>Whatsapp:</b>(08-- ---- --55)🤫<br />
+          <b>Telegram:</b> @alizulfiqarr<br />
+          <b>Instagram:</b> @Zulfqr.notion / @Rindu.yang.menulis<br />
+          <b>Email:</b> alzaprogramit@gmail.com
+        </p>
+ </section>
+ <footer>
+      <p>&copy; 2025 HSI Boarding School Purworejo. All rights reserved.</p>
+ </footer>
+{% endblock %}

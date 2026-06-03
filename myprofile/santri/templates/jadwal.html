@@ -1,0 +1,48 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Beranda{% endblock %}
+{% block page_title %}Jadwal Kegiatan Santri{% endblock %}
+{% block subtitle %}Pekan Ini: Materi HTML & CSS{% endblock %}
+
+{% block content %}
+  <section class="card">
+    <h2 class="judul">Jadwal Kegiatan Santri</h2>
+        <p>Berikut kegiatan belajar dan ibadah santri selama sepekan:</p>
+        
+        <table class="jadwal-table">
+          <thead>
+            <tr>
+              <th>Waktu</th>
+              <th>Hari</th>
+              <th>Kegiatan</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>04.00 - 05.30</td>
+              <td>setiap hari</td>
+              <td>Qiyamullail & Tahajjud</td>
+            </tr>
+            <tr>
+              <td>05.30 - 06.30</td>
+              <td>setiap hari</td>
+              <td>Sholat Subuh & Dzikir pagi</td>
+            </tr>
+            <tr>
+              <td>06.30 - 12.00</td>
+              <td>setiap hari</td>
+              <td>Pelajaran Bahasa arab & IT</td>
+            </tr>
+            <tr>
+              <td>13.00 - 21.00</td>
+              <td>setiap hari</td>
+              <td>Murojaah & Kajian</td>
+            </tr>
+          </tbody>
+        </table>
+  </section>
+  <footer>
+      <p>&copy; 2025 HSI Boarding School Purworejo. All rights reserved.</p>
+  </footer>
+{% endblock %}

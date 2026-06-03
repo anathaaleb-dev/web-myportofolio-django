@@ -1,0 +1,46 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Beranda{% endblock %}
+{% block page_title %}Galeri Karya Santri{% endblock %}
+{% block subtitle %}Karya pertama: website Profile pribadi{% endblock %}
+
+{% block content %}
+  <section class="gallery-section">
+     <h2 class="judul">Karya Desain</h2>
+        <p>IT HSI BOARDING SCHOOL</p>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card">
+            <img src="{%static 'images/lap-komputer.jpg' %}" alt="lap komputer"/>
+            <figcaption>Foto saat belajaat bersama di lap komputer</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img src="{%static 'images/logo-hsi.png' %}" alt="logo hsi" />
+            <figcaption>Darf awal desain logo profile</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img src="{%static 'images/hasilcoding.png' %}" alt="Hasil codingan" />
+            <figcaption>Tampilkan hasil Codingan HTML</figcaption>
+          </figure>
+
+          <!-- Tambah video pakai <video> -->
+          <figure class="gallery-card">
+            <video controls width="100%">
+              <source src="{%static 'images/udin.mp4' %}" type="video/mp4" />
+              Browser kamu tidak mendukung pemutar video.
+            </video>
+            <figcaption>Dokumentasi video singkat di asrama</figcaption>
+          </figure>
+        </div>
+  </section>
+  <section class="video-section">
+        <h2 class="judul">Karya Video</h2>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/TlV8mNbdg38?si=iaZoDIfIE0bIwsX2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </section>
+  <footer>
+      <p>&copy; 2025 HSI Boarding School Purworejo. All rights reserved.</p>
+ </footer>
+{% endblock %}
